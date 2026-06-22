@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdul Fuad Nurdiansah — Web Developer</title>
+  <meta name="description" content="Portofolio Abdul Fuad Nurdiansah — Web Developer & mahasiswa Teknik Informatika. PHP, Python/Flask, Flutter." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__logo">alfnnn<span>.dev</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__content reveal">
+        <p class="hero__tag"><span class="dot"></span> Available for work</p>
+        <h1 class="hero__title">Web<br />Developer</h1>
+        <p class="hero__role" id="typed"></p>
+        <p class="hero__desc">Mahasiswa Teknik Informatika yang suka ngoprek aplikasi web — dari merancang database, bikin fitur CRUD &amp; login, sampai coba-coba machine learning. Belakangan lagi fokus mendalami pengembangan web.</p>
+        <div class="hero__chips">
+          <span>PHP</span><span>Python</span><span>Flask</span><span>Flutter</span><span>JavaScript</span>
+        </div>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">Lihat Proyek ↓</a>
+          <a href="#contact" class="btn btn--ghost">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero__card reveal">
+        <div class="id-lanyard"></div>
+        <div class="id-card" id="idCard" title="Senggol atau klik saya :)">
+          <img src="assets/profile.jpg" alt="Abdul Fuad Nurdiansah" />
+          <div class="id-card__name">ABDUL FUAD N.</div>
+          <div class="id-card__role">WEB DEVELOPER</div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint">SCROLL ↓</a>
+    </section>
+
+    <section class="section" id="about">
+      <p class="section__label reveal">// about me</p>
+      <div class="about">
+        <div class="about__text reveal">
+          <h2 class="section__title">Abdul Fuad<br />Nurdiansah</h2>
+          <p>Halo! Saya mahasiswa S1 Teknik Informatika di Universitas Duta Bangsa Surakarta. Paling sering saya ngoprek pengembangan web pakai <strong>PHP</strong> dan <strong>Python (Flask)</strong>, tapi juga pernah bikin aplikasi <strong>mobile</strong> dengan Flutter dan <strong>desktop</strong> dengan Java.</p>
+          <p>Terbiasa kerja tim pakai Git &amp; GitHub, suka hal yang rapi dan detail, dan cepat menyesuaikan diri dengan tools baru.</p>
+          <div class="about__btns">
+            <a href="assets/CV_Abdul_Fuad_Nurdiansah.pdf" download class="btn btn--primary">Download CV</a>
+            <a href="#projects" class="btn btn--ghost">Lihat Proyek ↗</a>
+          </div>
+        </div>
+        <div class="about__stats reveal">
+          <div class="stat"><span class="stat__num" data-target="5">0</span><span class="stat__label">Proyek</span></div>
+          <div class="stat"><span class="stat__num" data-target="4">0</span><span class="stat__label">Bahasa &amp; Framework</span></div>
+          <div class="stat"><span class="stat__num" data-target="3">0</span><span class="stat__label">Tahun Ngoding</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="section__label reveal">// skills</p>
+      <h2 class="section__title reveal">Keahlian Teknis</h2>
+      <div class="skills">
+        <div class="skill-card reveal">
+          <h3>Pengembangan Web</h3>
+          <ul><li>PHP</li><li>Python (Flask)</li><li>JavaScript (jQuery)</li><li>HTML5 &amp; CSS3</li><li>Bootstrap</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Mobile &amp; Desktop</h3>
+          <ul><li>Flutter (Dart)</li><li>Firebase</li><li>Java (NetBeans)</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Basis Data &amp; Machine Learning</h3>
+          <ul><li>MySQL</li><li>SQLite &amp; SQLAlchemy</li><li>Random Forest</li><li>NumPy &amp; Pandas</li></ul>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Tools &amp; Desain</h3>
+          <ul><li>Git &amp; GitHub</li><li>VS Code, Android Studio</li><li>Figma, Canva</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <p class="section__label reveal">// projects</p>
+      <h2 class="section__title reveal">Proyek Unggulan</h2>
+      <div class="projects" id="projectsGrid"></div>
+    </section>
+
+    <section class="section" id="certificates">
+      <p class="section__label reveal">// certificates</p>
+      <h2 class="section__title reveal">Sertifikat &amp; Pelatihan</h2>
+      <div class="certs" id="certsGrid"></div>
+    </section>
+
+    <section class="section" id="contact">
+      <p class="section__label reveal">// contact</p>
+      <h2 class="section__title reveal">Mari Berkenalan</h2>
+      <p class="contact__lead reveal">Terbuka untuk peluang kerja, magang, atau sekadar diskusi proyek. Boleh hubungi lewat:</p>
+      <div class="contact__grid reveal">
+        <a href="mailto:abdulfn12@gmail.com" class="contact__item"><span>✉</span> abdulfn12@gmail.com</a>
+        <a href="https://wa.me/6282241410485" target="_blank" rel="noopener" class="contact__item"><span>☎</span> +62 822-4141-0485</a>
+        <a href="https://github.com/alfnnn" target="_blank" rel="noopener" class="contact__item"><span>↗</span> github.com/alfnnn</a>
+        <a href="https://www.instagram.com/4l.fnnn_?igsh=eHk0NzR1bTBza2Fs" target="_blank" rel="noopener" class="contact__item"><span>◎</span> @4l.fnnn_</a>
+        <div class="contact__item"><span>◍</span> Sukoharjo, Jawa Tengah</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Abdul Fuad Nurdiansah — dibuat dengan HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Tutup">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
